@@ -1,0 +1,61 @@
+{
+  "welcome": "Добро пожаловать",
+  "signIn": "Войдите в свой аккаунт",
+  "username": "Имя пользователя",
+  "password": "Пароль",
+  "login": "Войти",
+  "dark": "Темный режим",
+  "light": "Светлый режим",
+  "language": "Язык",
+  "uzbek": "Узбекский",
+  "russian": "Русский",
+  "english": "Английский",
+  "loginSuccess": "Вход выполнен успешно",
+  "loginFailed": "Ошибка входа",
+  "dashboard": {
+    "title": "Главная панель",
+    "stats": {
+      "earnings": "Доход",
+      "sales": "Продажи",
+      "users": "Пользователи",
+      "revenue": "Выручка"
+    },
+    "charts": {
+      "weeklyRevenue": "Недельный доход",
+      "salesLine": "График продаж"
+    }
+  },
+  "products": "Продукты",
+  "users": "Пользователи",
+  "logout": "Выход",
+  "charts": {
+    "salesBar": "Диаграмма продаж (столбцы)",
+    "salesLine": "Диаграмма продаж (линии)"
+  },
+  "sidebar": {
+    "title": "Админ Панель",
+    "dashboard": "Главная",
+    "products": "Продукты",
+    "users": "Пользователи",
+    "darkMode": "Тёмная тема",
+    "language": "Язык"
+  },
+  "navbar": {
+    "welcome": "Добро пожаловать",
+    "search": "Поиск..."
+  },
+   "users": {
+    "searchPlaceholder": "Поиск пользователей...",
+    "search": "Поиск",
+    "add": "Добавить",
+    "firstName": "Имя",
+    "lastName": "Фамилия",
+    "email": "Эл. почта",
+    "actions": "Действия",
+    "edit": "Редактировать",
+    "save": "Сохранить",
+    "delete": "Удалить",
+    "loading": "Загрузка...",
+    "id": "ID"
+  }
+}

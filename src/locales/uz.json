@@ -1,0 +1,40 @@
+{
+  "sidebar": {
+    "title": "Admin Panel",
+    "dashboard": "Bosh sahifa",
+    "products": "Mahsulotlar",
+    "users": "Foydalanuvchilar",
+    "darkMode": "Tungi rejim",
+    "language": "Til"
+  },
+  "navbar": {
+    "welcome": "Xush kelibsiz"
+  },
+  "dashboard": {
+    "stats": {
+      "earnings": "Daromad",
+      "sales": "Sotuvlar",
+      "users": "Foydalanuvchilar",
+      "revenue": "Tushum"
+    },
+    "charts": {
+      "weeklyRevenue": "Haftalik daromad",
+      "salesLine": "Sotuvlar grafikasi"
+    }
+  },
+  "logout": "Chiqish",
+   "users": {
+    "searchPlaceholder": "Foydalanuvchilarni qidirish...",
+    "search": "Qidirish",
+    "add": "Qo'shish",
+    "firstName": "Ismi",
+    "lastName": "Familiyasi",
+    "email": "Email",
+    "actions": "Amallar",
+    "edit": "Tahrirlash",
+    "save": "Saqlash",
+    "delete": "O‘chirish",
+    "loading": "Yuklanmoqda...",
+    "id": "ID"
+  }
+}

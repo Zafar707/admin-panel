@@ -1,0 +1,62 @@
+{
+  "welcome": "Welcome back",
+  "signIn": "Sign in to your account",
+  "username": "Username",
+  "password": "Password",
+  "login": "Login",
+  "dark": "Dark mode",
+  "light": "Light mode",
+  "language": "Language",
+  "uzbek": "Uzbek",
+  "russian": "Russian",
+  "english": "English",
+  "loginSuccess": "Login successful",
+  "loginFailed": "Login failed",
+  "charts": {
+    "salesBar": "Sales Bar Chart",
+    "salesLine": "Sales Line Chart"
+  },
+  "dashboard": {
+    "title": "Main Dashboard",
+    "stats": {
+      "earnings": "Earnings",
+      "spend": "Spend this month",
+      "sales": "Sales",
+      "tasks": "New Tasks",
+      "users": "Users",
+      "revenue": "Revenue"
+    },
+    "charts": {
+      "weeklyRevenue": "Weekly Revenue",
+      "dailyTraffic": "Daily Traffic",
+      "visitors": "Visitors"
+    }
+  },
+  "sidebar": {
+    "title": "Admin Panel",
+    "dashboard": "Dashboard",
+    "products": "Products",
+    "users": "Users",
+    "darkMode": "Dark Mode",
+    "language": "Language"
+  },
+  "navbar": {
+    "welcome": "Welcome",
+    "search": "Search..."
+  },
+  "logout": "Logout",
+   "users": {
+    "searchPlaceholder": "Search users...",
+    "search": "Search",
+    "add": "Add",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "email": "Email",
+    "actions": "Actions",
+    "edit": "Edit",
+    "save": "Save",
+    "delete": "Delete",
+    "loading": "Loading...",
+    "id": "ID"
+  }
+}
